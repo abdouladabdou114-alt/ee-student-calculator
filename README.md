@@ -9,7 +9,7 @@ A lightweight, browser-based toolkit designed to help Electrical Engineering stu
 
 ## ✨ Features
 - **Ohm's Law Calculator:** Quickly compute Voltage (V), Current (I), Resistance (R), or Power (P).
-- **Resistor Color Code Decoder:** Convert 4-band and 5-band resistor colors into exact resistance values.
+- **4-Band Resistor Decoder:** Decode resistor color bands (digits, multiplier, and tolerance) into formatted resistance values.
 - **Unit Converter:** Easily switch between milli, kilo, mega, and standard SI electrical units.
 - **Clean & Responsive UI:** Works smoothly on both desktop and mobile browsers.
 
