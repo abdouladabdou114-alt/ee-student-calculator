@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EE Student Calculator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>EE Student Calculator ⚡</h1>
+    <p class="subtitle">Ohm's Law & SI Unit Converter</p>
+
+    <section class="card">
+      <h2>Ohm's Law (V = I × R)</h2>
+      <div class="grid">
+        <label>Voltage (V)
+          <input type="number" id="v" step="any" placeholder="e.g. 12" />
+        </label>
+        <label>Current (A)
+          <input type="number" id="i" step="any" placeholder="e.g. 2" />
+        </label>
+        <label>Resistance (Ω)
+          <input type="number" id="r" step="any" placeholder="e.g. 6" />
+        </label>
+      </div>
+      <button id="calcBtn" type="button">Calculate Missing Value</button>
+      <p id="ohmResult" class="result"></p>
+    </section>
+
+    <section class="card">
+      <h2>SI Unit Converter</h2>
+      <div class="grid">
+        <label>Value
+          <input type="number" id="unitVal" step="any" value="1" />
+        </label>
+        <label>From
+          <select id="fromPrefix">
+            <option value="1e-6">micro (μ)</option>
+            <option value="1e-3" selected>milli (m)</option>
+            <option value="1">base (1)</option>
+            <option value="1e3">kilo (k)</option>
+            <option value="1e6">mega (M)</option>
+          </select>
+        </label>
+        <label>To
+          <select id="toPrefix">
+            <option value="1e-6">micro (μ)</option>
+            <option value="1e-3">milli (m)</option>
+            <option value="1" selected>base (1)</option>
+            <option value="1e3">kilo (k)</option>
+            <option value="1e6">mega (M)</option>
+          </select>
+        </label>
+      </div>
+      <button id="convBtn" type="button">Convert</button>
+      <p id="convResult" class="result"></p>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
