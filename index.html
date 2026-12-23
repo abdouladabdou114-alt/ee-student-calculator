@@ -56,7 +56,62 @@
       <button id="convBtn" type="button">Convert</button>
       <p id="convResult" class="result"></p>
     </section>
-  </main>
+ <section class="card">
+      <h2>4-Band Resistor Decoder</h2>
+      <div class="grid">
+        <label>Band 1
+          <select id="b1">
+            <option value="0">Black (0)</option>
+            <option value="1" selected>Brown (1)</option>
+            <option value="2">Red (2)</option>
+            <option value="3">Orange (3)</option>
+            <option value="4">Yellow (4)</option>
+            <option value="5">Green (5)</option>
+            <option value="6">Blue (6)</option>
+            <option value="7">Violet (7)</option>
+            <option value="8">Grey (8)</option>
+            <option value="9">White (9)</option>
+          </select>
+        </label>
+        <label>Band 2
+          <select id="b2">
+            <option value="0" selected>Black (0)</option>
+            <option value="1">Brown (1)</option>
+            <option value="2">Red (2)</option>
+            <option value="3">Orange (3)</option>
+            <option value="4">Yellow (4)</option>
+            <option value="5">Green (5)</option>
+            <option value="6">Blue (6)</option>
+            <option value="7">Violet (7)</option>
+            <option value="8">Grey (8)</option>
+            <option value="9">White (9)</option>
+          </select>
+        </label>
+        <label>Multiplier
+          <select id="mult">
+            <option value="1">Black (×1)</option>
+            <option value="10">Brown (×10)</option>
+            <option value="100" selected>Red (×100)</option>
+            <option value="1000">Orange (×1k)</option>
+            <option value="10000">Yellow (×10k)</option>
+            <option value="100000">Green (×100k)</option>
+            <option value="1000000">Blue (×1M)</option>
+            <option value="0.1">Gold (×0.1)</option>
+            <option value="0.01">Silver (×0.01)</option>
+          </select>
+        </label>
+        <label>Tolerance
+          <select id="tol">
+            <option value="±1%">Brown (±1%)</option>
+            <option value="±2%">Red (±2%)</option>
+            <option value="±5%" selected>Gold (±5%)</option>
+            <option value="±10%">Silver (±10%)</option>
+          </select>
+        </label>
+      </div>
+      <button id="resBtn" type="button">Decode Resistor</button>
+      <p id="resResult" class="result"></p>
+    </section> </main>
 
   <script src="script.js"></script>
 </body>
