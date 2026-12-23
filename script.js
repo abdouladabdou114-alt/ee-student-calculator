@@ -40,4 +40,18 @@ document.getElementById("convBtn").addEventListener("click", () => {
   }
   const result = (val * from) / to;
   out.textContent = `Result: ${result.toPrecision(6)}`;
+});function formatOhms(ohms) {
+  if (ohms >= 1e6) return `${(ohms / 1e6).toFixed(2)} MΩ`;
+  if (ohms >= 1e3) return `${(ohms / 1e3).toFixed(2)} kΩ`;
+  return `${ohms.toFixed(2)} Ω`;
+}
+
+document.getElementById("resBtn").addEventListener("click", () => {
+  const b1 = parseInt(document.getElementById("b1").value, 10);
+  const b2 = parseInt(document.getElementById("b2").value, 10);
+  const mult = parseFloat(document.getElementById("mult").value);
+  const tol = document.getElementById("tol").value;
+
+  const ohms = (b1 * 10 + b2) * mult;
+  document.getElementById("resResult").textContent = `Resistance: ${formatOhms(ohms)} ${tol}`;
 });
